@@ -27,6 +27,8 @@ if (SUPABASE_URL && SUPABASE_ANON_KEY && SUPABASE_URL.startsWith('http')) {
         delete: () => mockQuery(),
         eq: () => mockQuery(),
         in: () => mockQuery(),
+        gte: () => mockQuery(),
+        lte: () => mockQuery(),
         order: () => mockQuery(),
         single: () => Promise.resolve(mockResponse),
         then: (resolve) => resolve(mockResponse),
