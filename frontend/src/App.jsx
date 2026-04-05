@@ -9,6 +9,7 @@ import AdminLogin from './pages/admin/AdminLogin';
 import Kitchen from './pages/admin/Kitchen';
 import ManageMenu from './pages/admin/ManageMenu';
 import Reports from './pages/admin/Reports';
+import AdminRoute from './components/AdminRoute';
 import './styles/global.css';
 
 function AppContent() {
@@ -27,9 +28,9 @@ function AppContent() {
 
         {/* Admin Routes */}
         <Route path="/admin" element={<AdminLogin />} />
-        <Route path="/admin/kitchen" element={<Kitchen />} />
-        <Route path="/admin/manage" element={<ManageMenu />} />
-        <Route path="/admin/reports" element={<Reports />} />
+        <Route path="/admin/kitchen" element={<AdminRoute><Kitchen /></AdminRoute>} />
+        <Route path="/admin/manage" element={<AdminRoute><ManageMenu /></AdminRoute>} />
+        <Route path="/admin/reports" element={<AdminRoute><Reports /></AdminRoute>} />
       </Routes>
     </div>
   );

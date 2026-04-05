@@ -160,7 +160,7 @@ export default function Reports() {
                                         <td style={{ fontWeight: 'bold' }}>₹{Number(order.total).toFixed(2)}</td>
                                         <td><span className={`order-status-badge ${order.status}`}>{order.status}</span></td>
                                         <td>
-                                            <span className="pay-mode-badge">{order.payment_method.toUpperCase()}</span>
+                                            <span className="pay-mode-badge">{(order.payment_method || 'cash').toUpperCase()}</span>
                                         </td>
                                         <td>{getPaymentBadge(order)}</td>
                                     </tr>
